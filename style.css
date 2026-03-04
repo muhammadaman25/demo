@@ -1,0 +1,76 @@
+  *{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    height: 100vh;
+    background-image: url(./image/image\ copy.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+}
+.main{
+    width: 350px;
+    height: 450px;
+}
+h1{
+    color: white;
+    padding: 20px;
+    margin-top: 90px;
+    text-transform: uppercase;
+    margin-left: 60px;
+
+}
+p{
+    color: white;
+    padding: 20px;
+    margin-top: 70px;
+    margin-left:70px ;
+}
+.container{
+    background-color: black;
+    border-radius: 30px;
+    width: 450px;
+    height: 440px;
+    cursor: pointer;
+    box-shadow: 2px 4px 6px white;
+    margin-left: 350px;
+    margin-top: 50px;
+}
+h2{
+    margin-left: 110px;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-decoration: underline;
+    margin-top: 10px;
+}
+input{
+    border-radius: 5px;
+    width: 300px;
+    height: 40px;
+    margin-top: 45px;
+    margin-left: 50px;
+}
+p{
+    font-size: 20px;
+    margin-left: 50px;
+    margin-top: 20px;
+}
+a{
+    margin-left: 80px;
+    font-size: 20px;
+}
+button{
+    margin-left: 70px;
+    width: 200px;
+    height: 30px;
+    margin-top: 30px;
+}
+button:hover{
+    background-color: #ff7200;
+} 
+
+
+
+
